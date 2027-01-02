@@ -2,6 +2,8 @@
 
 @import "tailwindcss";
 /* nav */
+h1,h2,h3,h4,h5{ @apply font-['chewy']}
+
 nav {
   @apply flex justify-between items-center p-4 relative bg-white;
 }

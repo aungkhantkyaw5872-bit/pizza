@@ -3,12 +3,15 @@
   "version": "1.0.0",
   "description": "Pizza Shop",
   "main": "index.js",
-    "scripts": {
+  "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "npx @tailwindcss/cli -i ./css/input.css -o ./css/output.css --watch"
   },
   "keywords": [],
   "author": "Vincent",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "tiny-slider": "^2.9.4"
+  }
 }
